@@ -1,5 +1,10 @@
 # vCISO Coverage Builder + AI Copy Control Plane
 
+## Live demo
+
+https://upwork-demo-w1320-m-full-stack-engi.vercel.app
+
+
 A Next.js (App Router) demo with two parts:
 
 1. **Coverage builder (`/`)**: three vCISO service tiers (Starter, Growth, Enterprise), five add-ons, and a sticky summary that shows the monthly or annual total (annual is 15% off). The selected tier, add-ons and billing period are kept in the URL, so a copied link reopens the same configuration.
